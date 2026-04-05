@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "CryptoX",
+    "slug": "cryptox-mobile",
+    "scheme": "cryptox",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "icon": "./assets/cryptox-icon.png",
+    "splash": {
+      "image": "./assets/cryptox-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#08111b"
+    },
+    "android": {
+      "package": "com.cryptox.mobile",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/cryptox-adaptive.png",
+        "backgroundColor": "#08111b"
+      }
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-web-browser"
+    ]
+  }
+}
